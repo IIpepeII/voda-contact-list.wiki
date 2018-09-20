@@ -6,11 +6,11 @@ In the default view you can see all the possible contact cards.
 
 If you click on a card, the view of that profile appears where you can edit or delete that contact.
 
-https://github.com/IIpepeII/voda-contact-list/blob/master/static/tutorial/edit_and_delete.png
+![](https://github.com/IIpepeII/voda-contact-list/blob/master/static/tutorial/edit_and_delete.png)
 
 The circle shaped red icon at the bottom left corner is the Add Profile button. It brings you to the Add Profile page.
 
-https://github.com/IIpepeII/voda-contact-list/blob/master/static/tutorial/add_contact.png
+![](https://github.com/IIpepeII/voda-contact-list/blob/master/static/tutorial/add_contact.png)
 
 ## Vodafone logo
  
